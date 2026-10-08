@@ -1,0 +1,86 @@
+# Public sources checked on 2026-10-08. Maintenance notes, not rendered on the website.
+scholar_profile: https://scholar.google.com/citations?user=iKN9NJkAAAAJ&hl=en&pagesize=100
+scholar_entries: 7
+displayed_works: 7
+deduplication: >-
+  Conference/journal papers and their arXiv copies share one entry. On 2026-10-08
+  the author identified IEEE document 11578335 as the published version of
+  ObjLoc. Publisher-deposited Crossref metadata confirms that this document is
+  the existing OpenReLoc RA-L article, DOI 10.1109/LRA.2026.3707356. The older
+  ObjLoc manuscript is therefore merged into that article, leaving six existing
+  works. The author subsequently provided FreeLoc as an additional work.
+papers:
+  freeloc_corl_2026:
+    metadata:
+      - https://arxiv.org/abs/2610.05011
+      - https://zju3dv.github.io/freeloc/
+    venue_note: Accepted at CoRL 2026, as stated on arXiv and the official project page.
+    author_note: Full author list follows arXiv and the official project BibTeX.
+    teaser: https://zju3dv.github.io/freeloc/assets/images/teaser/teaser.png
+    local_asset: assets/teaser/freeloc.png
+    arxiv_release: 2026-10-04
+    news: September 2026 acceptance update and month explicitly provided by the author; no exact acceptance day asserted.
+  openreloc_ral_2026:
+    metadata:
+      - https://api.crossref.org/works/10.1109/LRA.2026.3707356
+      - https://arxiv.org/abs/2606.24767
+      - https://ieeexplore.ieee.org/abstract/document/11578335
+    teaser: https://arxiv.org/html/2606.24767v1/teaser.png
+    figure: 1
+    local_asset: assets/teaser/openreloc.png
+    news: August 2026 issue publication; no exact acceptance date asserted.
+  autopath_ral_2026:
+    metadata:
+      - https://api.crossref.org/works/10.1109/LRA.2026.3699267
+      - https://arxiv.org/abs/2607.11739
+    teaser: https://arxiv.org/html/2607.11739v1/teaser.png
+    figure: 1
+    local_asset: assets/teaser/autopath.png
+    news: July 2026 issue publication; no exact acceptance date asserted.
+  diffwind_iclr_2026:
+    metadata:
+      - https://zju3dv.github.io/DiffWind/
+      - https://arxiv.org/abs/2603.09668
+    teaser: https://raw.githubusercontent.com/huahuo359/open_access_assets/main/DiffWind-ICLR2026/teaser.png
+    local_asset: assets/teaser/diffwind.png
+    arxiv_release: 2026-03-10
+    news: Excluded from News at the author's request.
+    author_note: Full author list follows the official project BibTeX.
+  bim3_cikm_2025:
+    metadata:
+      - https://api.crossref.org/works/10.1145/3746252.3761273
+      - https://github.com/yifan-gao-dev/BIM3
+      - https://www.cikm2025.org/program/accepted-papers
+    teaser_status: Extracted from the author's locally supplied PDF.
+    source_pdf: /home/hc/Download/3746252.3761273 (1).pdf
+    source_pdf_sha256: fbd1ac3dfbb4e7547a94794591732a02ca55440a930c984223da84482d5a9a27
+    figure: 1
+    pdf_page: 3
+    printed_page: 698
+    local_asset: assets/teaser/bim3.jpg
+    extraction: >-
+      Poppler render at 144 dpi, figure-only crop (x=122, y=164, width=982,
+      height=460 pixels), JPEG quality 92. Original PDF left unchanged.
+    publication_date: 2025-11-10
+    news: Excluded from News at the author's request.
+  PC-planner_siggraph_asia_2024:
+    metadata:
+      - https://arxiv.org/abs/2410.12805
+      - https://zhpcui.github.io/
+      - https://zju3dv.github.io/pc-planner/
+    local_asset: assets/teaser/pc_planner.jpg
+    author_note: Restored Hujun Bao, missing from the previous website entry.
+    news: Existing author-provided 2024-09-19 acceptance update retained.
+  From_satellite_to_ground_ICRA_2024:
+    metadata:
+      - https://ieeexplore.ieee.org/document/10611658
+    local_asset: assets/teaser/teaser_icra_2024.png
+    news: Existing author-provided 2024-01-29 acceptance update retained.
+  objloc_openreview:
+    metadata:
+      - https://scholar.google.com/citations?view_op=view_citation&user=iKN9NJkAAAAJ&citation_for_view=iKN9NJkAAAAJ:IjCSPb-OGe4C
+      - https://openreview.net/forum?id=KrhLCdXmh9
+    previous_title: "ObjLoc: Indoor Camera Relocalization based on Open-Vocabulary Object-Level Mapping"
+    merged_into: openreloc_ral_2026
+    published_version: https://ieeexplore.ieee.org/abstract/document/11578335
+    version_relationship: Explicitly confirmed by the author on 2026-10-08.

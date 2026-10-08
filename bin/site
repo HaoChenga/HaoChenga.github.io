@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+site_env_name="haocheng-site"
+script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+repo_root="$(dirname -- "$script_dir")"
+
+if ! command -v conda >/dev/null 2>&1; then
+  echo "Conda was not found in PATH." >&2
+  exit 1
+fi
+
+if ! site_env_prefix="$(conda run -n "$site_env_name" printenv CONDA_PREFIX 2>/dev/null)"; then
+  echo "Conda environment '$site_env_name' was not found." >&2
+  exit 1
+fi
+
+ruby_executable="$site_env_prefix/bin/ruby"
+bundle_executable="$site_env_prefix/site-gems/gems/bundler-2.4.22/exe/bundle"
+
+if [[ ! -x "$ruby_executable" || ! -f "$bundle_executable" ]]; then
+  echo "The '$site_env_name' environment is incomplete." >&2
+  exit 1
+fi
+
+if [[ $# -eq 0 ]]; then
+  set -- serve
+fi
+
+cd "$repo_root"
+
+exec conda run --no-capture-output -n "$site_env_name" env \
+  GEM_HOME="$site_env_prefix/site-gems" \
+  GEM_PATH="$site_env_prefix/site-gems" \
+  BUNDLE_GEMFILE="$repo_root/Gemfile" \
+  BUNDLE_PATH="$site_env_prefix/site-bundle" \
+  BUNDLE_DISABLE_SHARED_GEMS=true \
+  "$ruby_executable" "$bundle_executable" exec jekyll "$@"

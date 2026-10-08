@@ -1,46 +1,96 @@
 ---
 ---
 
-Buttons:
-- `abbr`: Adds an abbreviation to the left of the entry. You can add links to these by creating a venue.yaml-file in the _data folder and adding entries that match.
-- `abstract`: Adds an "Abs" button that expands a hidden text field when clicked to show the abstract text
-- `arxiv`: Adds a link to the Arxiv website (Note: only add the arxiv identifier here - the link is generated automatically)
-- `bibtex_show`: Adds a "Bib" button that expands a hidden text field with the full bibliography entry
-- `html`: Inserts an "HTML" button redirecting to the user-specified link
-- `pdf`: Adds a "PDF" button redirecting to a specified file (if a full link is not specified, the file will be assumed to be placed in the /assets/pdf/ directory)
-- `supp`: Adds a "Supp" button to a specified file (if a full link is not specified, the file will be assumed to be placed in the /assets/pdf/ directory)
-- `blog`: Adds a "Blog" button redirecting to the specified link
-- `code`: Adds a "Code" button redirecting to the specified link
-- `poster`: Adds a "Poster" button redirecting to a specified file (if a full link is not specified, the file will be assumed to be placed in the /assets/pdf/ directory)
-- `video`: Adds a "Video" button redirecting to a specified file (if a full link is not specified, the file will be assumed to be placed in the /assets/video/ directory)
-- `slides`: Adds a "Slides" button redirecting to a specified file (if a full link is not specified, the file will be assumed to be placed in the /assets/pdf/ directory)
-- `website`: Adds a "Website" button redirecting to the specified link
-- `altmetric`: Adds an [Altmetric](https://www.altmetric.com/) badge (Note: if DOI is provided just use `true`, otherwise only add the altmetric identifier here - the link is generated automatically)
-- `dimensions`: Adds a [Dimensions](https://www.dimensions.ai/) badge (Note: if DOI or PMID is provided just use `true`, otherwise only add the Dimensions' identifier here - the link is generated automatically)
-- 'ProjectPage’: Adds a "Project Page" button redirecting to the specified link
-- 'paper': Adds a "Paper" button redirecting to the specified link
-
-
-@article{PC-planner_siggraph_asia_2024,
-	title = {PC-Planner: Physics-Constrained Self-Supervised Learning for Robust Neural Motion Planning with Shape-Aware Distance Function},
-	author = {Xujie*, Shen and Haocheng*, Peng and Zesong, Yang and Juzhan, Xu and Ruizhen, Hu and Zhaopeng, Cui},
-	year={2024},
-	month=Sep,
-	journal = {SIGGRAPH Asia 2024 Conference},
-	selected = {true},
-	preview = pc_planner.jpg,
-	project_page =https://zju3dv.github.io/pc-planner/,
-	paper = https://arxiv.org/abs/2410.12805
+@inproceedings{freeloc_corl_2026,
+  title        = {FreeLoc: Online Floorplan Localization via Diffusion-Aided Pose Refinement},
+  author       = {Peng, Haocheng and Zhou, Boyang and Hu, Jiarui and Guo, Xiyue and Zhang, Ziyang and Zhao, Boming and Gao, Yifan and Li, Xiao and Bao, Hujun and Cui, Zhaopeng},
+  year         = {2026},
+  booktitle    = {Conference on Robot Learning},
+  venue_short  = {CoRL},
+  preview      = {freeloc.png},
+  project_page = {https://zju3dv.github.io/freeloc/},
+  paper        = {https://arxiv.org/abs/2610.05011}
 }
 
-@article{From_satellite_to_ground_ICRA_2024,
-	title = {From Satellite to Ground: Satellite Assisted Visual Localization with Cross-view Semantic Matching},
-	author = {Xiyue, Guo and Haocheng, Peng and Junjie, Hu and Hujun, Bao and Guofeng, Zhang},
-	year={2024},
-	month=Jan,
-	preview = teaser_icra_2024.png,
-	journal = {IEEE International Conference on Robotics and Automation (ICRA)},
-	selected = {true},
-	paper = https://ieeexplore.ieee.org/document/10611658
+@article{openreloc_ral_2026,
+  title        = {Compact Object-Level Representations With Open-Vocabulary Understanding for Indoor Visual Relocalization},
+  author       = {Cui, Zhaopeng and Hu, Jiarui and Liu, Jingbo and Zhao, Boming and Guo, Xiyue and Feng, Boyin and Peng, Haocheng and Shen, Yujun and Bao, Hujun and Zhang, Guofeng},
+  year         = {2026},
+  month        = {8},
+  journal      = {IEEE Robotics and Automation Letters},
+  volume       = {11},
+  number       = {8},
+  pages        = {9644--9651},
+  doi          = {10.1109/LRA.2026.3707356},
+  venue_short  = {RA-L},
+  preview      = {openreloc.png},
+  paper        = {https://ieeexplore.ieee.org/abstract/document/11578335},
+  arxiv        = {2606.24767},
+  publisher_page = {https://doi.org/10.1109/LRA.2026.3707356}
 }
 
+@article{autopath_ral_2026,
+  title        = {AutoPath: Learning Transferable Goal-Conditioned Stochastic Path Prior for Safe Navigation Without Human Demonstrations},
+  author       = {Zhang, Ziyang and Zhou, Boyang and Yang, Zesong and Peng, Haocheng and Gai, Zeming and Liang, Xiao and Shen, Yujun and Zou, Danping and Hu, Ruizhen and Bao, Hujun and Cui, Zhaopeng},
+  year         = {2026},
+  month        = {7},
+  journal      = {IEEE Robotics and Automation Letters},
+  volume       = {11},
+  number       = {7},
+  pages        = {8656--8663},
+  doi          = {10.1109/LRA.2026.3699267},
+  venue_short  = {RA-L},
+  preview      = {autopath.png},
+  paper        = {https://arxiv.org/abs/2607.11739},
+  publisher_page = {https://doi.org/10.1109/LRA.2026.3699267}
+}
+
+@inproceedings{diffwind_iclr_2026,
+  title        = {DiffWind: Physics-Informed Differentiable Modeling of Wind-Driven Object Dynamics},
+  author       = {Lei, Yuanhang and Zhao, Boming and Yang, Zesong and Li, Xingxuan and Cheng, Tao and Peng, Haocheng and Zhang, Ru and Yang, Yang and Huang, Siyuan and Shen, Yujun and Hu, Ruizhen and Bao, Hujun and Cui, Zhaopeng},
+  year         = {2026},
+  booktitle    = {International Conference on Learning Representations},
+  venue_short  = {ICLR},
+  preview      = {diffwind.png},
+  project_page = {https://zju3dv.github.io/DiffWind/},
+  paper        = {https://arxiv.org/abs/2603.09668},
+  publisher_page = {https://openreview.net/forum?id=vKVzihkbQo},
+  code         = {https://github.com/zju3dv/DiffWind}
+}
+
+@inproceedings{bim3_cikm_2025,
+  title        = {Bidirectional Temporal-Aware Modeling with Multi-Scale Mixture-of-Experts for Multivariate Time Series Forecasting},
+  author       = {Gao, Yifan and Zhao, Boming and Peng, Haocheng and Bao, Hujun and Zhao, Jiashu and Cui, Zhaopeng},
+  year         = {2025},
+  booktitle    = {ACM International Conference on Information and Knowledge Management},
+  pages        = {696--706},
+  doi          = {10.1145/3746252.3761273},
+  venue_short  = {CIKM},
+  preview      = {bim3.jpg},
+  paper        = {https://doi.org/10.1145/3746252.3761273},
+  code         = {https://github.com/yifan-gao-dev/BIM3}
+}
+
+@inproceedings{PC-planner_siggraph_asia_2024,
+  title        = {PC-Planner: Physics-Constrained Self-Supervised Learning for Robust Neural Motion Planning with Shape-Aware Distance Function},
+  author       = {Shen, Xujie* and Peng, Haocheng* and Yang, Zesong and Xu, Juzhan and Bao, Hujun and Hu, Ruizhen and Cui, Zhaopeng},
+  year         = {2024},
+  booktitle    = {SIGGRAPH Asia Conference Papers},
+  venue_short  = {SIGGRAPH Asia},
+  selected     = {true},
+  equal_contribution = {true},
+  preview      = {pc_planner.jpg},
+  project_page = {https://zju3dv.github.io/pc-planner/},
+  paper        = {https://arxiv.org/abs/2410.12805}
+}
+
+@inproceedings{From_satellite_to_ground_ICRA_2024,
+  title       = {From Satellite to Ground: Satellite Assisted Visual Localization with Cross-view Semantic Matching},
+  author      = {Guo, Xiyue and Peng, Haocheng and Hu, Junjie and Bao, Hujun and Zhang, Guofeng},
+  year        = {2024},
+  booktitle   = {IEEE International Conference on Robotics and Automation},
+  venue_short = {ICRA},
+  selected    = {true},
+  preview     = {teaser_icra_2024.png},
+  paper       = {https://ieeexplore.ieee.org/document/10611658}
+}
