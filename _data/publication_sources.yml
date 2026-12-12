@@ -1,7 +1,7 @@
 # Public sources checked on 2026-10-08. Maintenance notes, not rendered on the website.
 scholar_profile: https://scholar.google.com/citations?user=iKN9NJkAAAAJ&hl=en&pagesize=100
 scholar_entries: 7
-displayed_works: 7
+displayed_works: 8
 deduplication: >-
   Conference/journal papers and their arXiv copies share one entry. On 2026-10-08
   the author identified IEEE document 11578335 as the published version of
@@ -10,6 +10,18 @@ deduplication: >-
   ObjLoc manuscript is therefore merged into that article, leaving six existing
   works. The author subsequently provided FreeLoc as an additional work.
 papers:
+  macdriver_ral_2026:
+    metadata:
+      - https://api.crossref.org/works/10.1109/LRA.2026.3761690
+      - https://ieeexplore.ieee.org/document/11831625
+    teaser_status: Extracted from the author's locally supplied PDF.
+    source_pdf: /home/hc/data/backup/RAL-2026/final-version/camera-ready.pdf
+    source_pdf_sha256: 3880bdbd0be2059c4b0f807fbcb0ed96b1ce2006ba69898010f86fe3b88609f2
+    figure: 3
+    pdf_page: 7
+    local_asset: assets/teaser/mac-driver.jpg
+    extraction: Embedded figure extracted with Poppler, resized to 1200 pixels wide, and saved as JPEG.
+    news: December 2026 announcement of IEEE Xplore availability.
   freeloc_corl_2026:
     metadata:
       - https://arxiv.org/abs/2610.05011
